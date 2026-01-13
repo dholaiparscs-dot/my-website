@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাংলাদেশ ট্রান্সপোর্ট অ্যান্ড কুরিয়ার সার্ভিস লিমিটেড (BTCSL)</title>
+    <!-- Tailwind CSS CDN লিংক -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="fonts.googleapis.com" rel="stylesheet">
+    <style>
+        body { font-family: 'Baloo Da 2', 'Roboto', sans-serif; }
+		<style>
+    /* আপনার প্রয়োজন অনুযায়ী কাস্টম CSS এখানে যোগ করতে পারেন */
+    @keyframes slideInRight {
+        0% {
+            transform: translateX(-100%); /* শুরু হবে বাম দিক থেকে */
+            opacity: 0;
+        }
+        100% {
+            transform: translateX(100%); /* শেষ হবে ডান দিকে গিয়ে */
+            opacity: 1;
+        }
+    }
+
+    .animate-slide {
+        animation: slideInRight 10s infinite alternate forwards; /* 10 সেকেন্ড ধরে চলবে, বারবার হবে, দিক পরিবর্তন করবে */
+    }
+</style>
+
+		
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <!-- ১. নেভিগেশন বার -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-bold text-blue-700">BTCSL</a>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#services" class="text-gray-700 hover:text-blue-700">সেবা সমূহ</a>
+                    <a href="#tracking" class="text-gray-700 hover:text-blue-700">ট্র্যাকিং</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-700">যোগাযোগ</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- ২. হিরো সেকশন -->
+    <main>
+        <section class="bg-blue-700 text-white py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-5xl font-extrabold mb-4">দ্রুত, নির্ভরযোগ্য কুরিয়ার সার্ভিস আপনার দোরগোড়ায়</h1>
+                <p class="text-xl mb-8">বাংলাদেশ জুড়ে দ্রুততম সময়ে আপনার পার্সেল পৌঁছে দিতে আমরা প্রতিজ্ঞাবদ্ধ। ই-কমার্স ডেলিভারি ও কর্পোরেট সেবায় সেরা সমাধান।</p>
+                <a href="#contact" class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-lg shadow-lg font-semibold transition duration-300">এখনই একটি অর্ডার বুক করুন</a>
+            </div>
+        </section>
+
+        <!-- ৩. সার্ভিসেস সেকশন -->
+        <section id="services" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">আমাদের প্রধান সেবা সমূহ</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- সার্ভিস কার্ড ১: দ্রুত ডেলিভারি -->
+                    <div class="p-6 rounded-lg shadow-md bg-blue-50">
+                        <h3 class="text-xl font-semibold mb-3 text-blue-800">এক্সপ্রেস ডেলিভারি</h3>
+                        <p class="text-gray-600">ঢাকা শহরের ভেতরে একই দিনে (Same Day) অথবা ২৪ ঘণ্টার মধ্যে ডেলিভারি নিশ্চিত করি।</p>
+                    </div>
+                    <!-- সার্ভিস কার্ড ২: ক্যাশ অন ডেলিভারি (COD) -->
+                    <div class="p-6 rounded-lg shadow-md bg-green-50">
+                        <h3 class="text-xl font-semibold mb-3 text-green-800">ক্যাশ অন ডেলিভারি (COD)</h3>
+                        <p class="text-gray-600">নিরাপদে পণ্যের মূল্য সংগ্রহ করে মার্চেন্টদের ২৪ ঘণ্টার মধ্যে পেমেন্ট নিশ্চিত করি।</p>
+                    </div>
+                    <!-- সার্ভিস কার্ড ৩: দেশব্যাপী নেটওয়ার্ক -->
+                    <div class="p-6 rounded-lg shadow-md bg-yellow-50">
+                        <h3 class="text-xl font-semibold mb-3 text-yellow-800">দেশব্যাপী নেটওয়ার্ক</h3>
+                        <p class="text-gray-600">দেশের প্রতিটি জেলা ও উপজেলায় আমাদের নিজস্ব ডেলিভারি নেটওয়ার্ক রয়েছে।</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ৪. ট্র্যাকিং সেকশন -->
+        <section id="tracking" class="py-20 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">আপনার পার্সেল ট্র্যাক করুন</h2>
+                <div class="max-w-md mx-auto">
+                    <p class="text-gray-600 mb-4 text-center">আপনার ট্র্যাকিং আইডিটি নিচে প্রবেশ করান এবং রিয়েল-টাইম স্ট্যাটাস জানুন।</p>
+                    <input type="text" placeholder="ট্র্যাকিং আইডি লিখুন..." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 mb-4">
+                    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transition duration-300">ট্র্যাক করুন</button>
+                </div>
+            </div>
+			<!-- প্রাইসিং সেকশন -->
+<section id="pricing" class="py-20 bg-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">আমাদের মূল্য পরিকল্পনা</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- প্যাকেজ ১ -->
+            <div class="bg-white p-6 rounded-lg shadow-lg text-center border-t-4 border-blue-600">
+                <h3 class="text-2xl font-semibold mb-4">ঢাকা মেট্রো</h3>
+                <p class="text-4xl font-bold mb-4 text-blue-600">৳ ৬০</p>
+                <p class="text-gray-600">২৪ ঘণ্টার মধ্যে ডেলিভারি</p>
+                <p class="text-gray-600">৫০০০ টাকা পর্যন্ত COD</p>
+            </div>
+            <!-- প্যাকেজ ২ -->
+            <div class="bg-white p-6 rounded-lg shadow-lg text-center border-t-4 border-orange-600">
+                <h3 class="text-2xl font-semibold mb-4">জেলা শহর</h3>
+                <p class="text-4xl font-bold mb-4 text-orange-600">৳ ১২০</p>
+                <p class="text-gray-600">২-৩ দিনের মধ্যে ডেলিভারি</p>
+                <p class="text-gray-600">১০০০০ টাকা পর্যন্ত COD</p>
+            </div>
+            <!-- প্যাকেজ ৩ -->
+            <div class="bg-white p-6 rounded-lg shadow-lg text-center border-t-4 border-green-600">
+                <h3 class="text-2xl font-semibold mb-4">উপজেলা</h3>
+                <p class="text-4xl font-bold mb-4 text-green-600">৳ ১৫০</p>
+                <p class="text-gray-600">৩-৫ দিনের মধ্যে ডেলিভারি</p>
+                <p class="text-gray-600">১০০০০ টাকা পর্যন্ত COD</p>
+            </div>
+        </div>
+    </div>
+	<!-- FAQ সেকশন -->
+<section id="faq" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">সাধারণ জিজ্ঞাসা (FAQ)</h2>
+        <div class="max-w-4xl mx-auto space-y-4">
+            <!-- প্রশ্ন ১ -->
+            <div class="bg-gray-50 p-4 rounded-lg shadow-sm">
+                <h4 class="font-semibold text-lg">COD চার্জ কত?</h4>
+                <p class="text-gray-600 mt-2">আমাদের COD চার্জ মাত্র ১%।</p>
+            </div>
+            <!-- প্রশ্ন ২ -->
+            <div class="bg-gray-50 p-4 rounded-lg shadow-sm">
+                <h4 class="font-semibold text-lg">পেমেন্ট কখন সেটেল করা হয়?</h4>
+                <p class="text-gray-600 mt-2">ডেলিভারির ২৪ ঘণ্টার মধ্যে স্বয়ংক্রিয়ভাবে পেমেন্ট সেটেল করা হয়।</p>
+            </div>
+            <!-- প্রশ্ন ৩ -->
+            <div class="bg-gray-50 p-4 rounded-lg shadow-sm">
+                <h4 class="font-semibold text-lg">শনিবার কি ডেলিভারি হয়?</h4>
+                <p class="text-gray-600 mt-2">হ্যাঁ, আমরা সপ্তাহে ৭ দিনই ডেলিভারি সার্ভিস দিয়ে থাকি।</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+	
+	
+	
+</section>
+
+			
+        </section>
+
+    </main>
+
+    <!-- ৫. ফুটার/যোগাযোগ -->
+    <footer id="contact" class="bg-gray-800 text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">BTCSL</h3>
+                    <p class="text-gray-400">আমরা গ্রাহক সন্তুষ্টিতে বিশ্বাসী। আপনার বিশ্বস্ত ডেলিভারি পার্টনার।</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">দ্রুত লিংক</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#services" class="hover:text-white">সেবা সমূহ</a></li>
+                        <li><a href="#about" class="hover:text-white">আমাদের সম্পর্কে</a></li>
+                        <li><a href="mailto:info@btcs.com" class="hover:text-white">ইমেইল করুন</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">যোগাযোগ তথ্য</h3>
+                    <p class="text-gray-400">ইমেইল: info@btcs.com</p>
+                    <p class="text-gray-400">ফোন: +8801XXXXXXXXX</p>
+                    <p class="text-gray-400">ঠিকানা: দিলকুশা C/A, ঢাকা-১০০০, বাংলাদেশ।</p>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-700 pt-4 text-center">
+                <p class="text-gray-400">&copy; 2024 বাংলাদেশ ট্রান্সপোর্ট অ্যান্ড কুরিয়ার সার্ভিস লিমিটেড। সর্বস্বত্ব সংরক্ষিত।</p>
+            </div>
+        </div>
+		
+		
+		<!-- টেস্টিমোনিয়াল সেকশন -->
+<section id="testimonials" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">আমাদের গ্রাহকরা কী বলেন</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- রিভিউ কার্ড ১ -->
+            <div class="bg-gray-50 p-6 rounded-lg shadow-md italic">
+                <p class="text-gray-600">"বিটিসিএসএল-এর সার্ভিস খুবই দ্রুত এবং নির্ভরযোগ্য। আমার ই-কমার্স ব্যবসার জন্য সেরা পার্টনার!"</p>
+                <p class="mt-4 font-semibold text-gray-800">- মোঃ রাকিব, ই-কমার্স ওনার</p>
+            </div>
+            <!-- রিভিউ কার্ড ২ -->
+            <div class="bg-gray-50 p-6 rounded-lg shadow-md italic">
+                <p class="text-gray-600">"তাদের ক্যাশ অন ডেলিভারি সার্ভিস চমৎকার। পেমেন্ট নিয়ে কোনো চিন্তা করতে হয় না। ধন্যবাদ বিটিসিএসএল!"</p>
+                <p class="mt-4 font-semibold text-gray-800">- ফাতেমা আক্তার, উদ্যোক্তা</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+		
+    </footer>
+
+</body>
+</html>

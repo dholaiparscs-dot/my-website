@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমাদের ল্যান্ডিং পেজ</title>
+    <!-- Tailwind CSS CDN লিংক -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* আপনার প্রয়োজন অনুযায়ী কাস্টম CSS এখানে যোগ করতে পারেন */
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- ১. নেভিগেশন বার -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-bold text-blue-600">Logo</a>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#features" class="text-gray-700 hover:text-blue-600">বৈশিষ্ট্য</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600">আমাদের সম্পর্কে</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600">যোগাযোগ</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- ২. হিরো সেকশন (মুখ্য অংশ) -->
+    <main>
+        <section class="bg-blue-600 text-white py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-5xl font-extrabold mb-4">আপনার পণ্য/পরিষেবার শিরোনাম</h1>
+                <p class="text-xl mb-8">এখানে আপনার পণ্য বা পরিষেবা সম্পর্কে একটি আকর্ষণীয় বর্ণনা দিন। মানুষকে আগ্রহী করে তুলুন।</p>
+                <a href="#contact" class="bg-white text-blue-600 px-8 py-3 rounded-lg shadow-lg hover:bg-gray-100 font-semibold transition duration-300">এখনই শুরু করুন</a>
+            </div>
+        </section>
+
+        <!-- ৩. বৈশিষ্ট্য সেকশন -->
+        <section id="features" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">প্রধান বৈশিষ্ট্য</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- বৈশিষ্ট্য কার্ড ১ -->
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                        <h3 class="text-xl font-semibold mb-3">দ্রুত ডেলিভারি</h3>
+                        <p class="text-gray-600">আমরা খুব দ্রুত সময়ের মধ্যে আপনার পণ্য পৌঁছে দিই।</p>
+                    </div>
+                    <!-- বৈশিষ্ট্য কার্ড ২ -->
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                        <h3 class="text-xl font-semibold mb-3">সেরা মান</h3>
+                        <p class="text-gray-600">পণ্যের গুণমান নিয়ে আমরা কোনো আপস করি না।</p>
+                    </div>
+                    <!-- বৈশিষ্ট্য কার্ড ৩ -->
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                        <h3 class="text-xl font-semibold mb-3">সহজ রিটার্ন</h3>
+                        <p class="text-gray-600">পণ্য পছন্দ না হলে সহজেই ফেরত দিতে পারবেন।</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ৪. আমাদের সম্পর্কে সেকশন -->
+        <section id="about" class="py-20 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">আমাদের গল্প</h2>
+                <p class="text-gray-600 text-center max-w-3xl mx-auto">
+                    আমরা ২০১৫ সাল থেকে কাজ করছি এবং হাজার হাজার গ্রাহককে সফলভাবে পরিষেবা দিয়েছি। আমাদের লক্ষ্য হলো সেরা অভিজ্ঞতা দেওয়া।
+                </p>
+            </div>
+        </section>
+
+        <!-- ৫. কল টু অ্যাকশন/যোগাযোগ সেকশন -->
+        <section id="contact" class="py-20 bg-blue-600 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl font-bold mb-4">যোগাযোগ করুন</h2>
+                <p class="mb-8">যেকোনো প্রশ্ন বা অর্ডারের জন্য আমাদের সাথে যোগাযোগ করুন।</p>
+                <a href="mailto:info@shop.com" class="bg-white text-blue-600 px-8 py-3 rounded-lg shadow-lg hover:bg-gray-100 font-semibold transition duration-300">ইমেইল পাঠান</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ৬. ফুটার -->
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 আপনার কোম্পানির নাম। সর্বস্বত্ব সংরক্ষিত।</p>
+        </div>
+    </footer>
+
+</body>
+</html>
